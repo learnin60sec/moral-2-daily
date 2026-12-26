@@ -8702,3 +8702,85 @@ Upload successful: job.json (29KB)
 [07:06:59 +344.1 min]    Short made: 8774 KB
 [07:07:02 +344.1 min]    Short uploaded: https://youtube.com/shorts/v1S5FXs7XwE (public at 2026-12-25T13:00:00Z)
 [07:07:02 +344.1 min] === DONE in 344 min ===
+[01:14:24 +  0.0 min] === CLOUD DAILY: 4.5-min video, AI clips: ALL pictures ===
+[01:14:24 +  0.0 min]     style: 2d_mystery | picture model: schnell | film look: none | upload: yes | Gemini keys: 2
+[01:14:24 +  0.0 min]    Kaggle can animate 50 pages today -> up to 3.9 min with a moving clip on EVERY page
+[01:14:24 +  0.0 min]    video shortened from 4.5 to 3.9 min so no page is left without a clip
+[01:14:24 +  0.0 min] STEP 1 story + voice
+[02:02:23 + 48.0 min]    real YouTube search matched by the story: mystery story in hindi short
+[02:02:23 + 48.0 min]    दर्जी काका की दुकान पर सिलते अनोखे कोट: 25 pictures needed
+[02:02:23 + 48.0 min] STEP 2 pictures: drawn on Kaggle with ComfyUI (FLUX schnell) in the same job as the clips
+[02:02:23 + 48.0 min] STEP 3+4 key moments -> Kaggle clips
+[02:02:23 + 48.0 min]    prompt 001.png (written by story script (picture drawn on Kaggle)): Medium shot, evening, dim golden light casting warm amber tones from the right side, rich 2D cartoon style wit...
+[02:02:23 + 48.0 min]    prompt 002.png (written by story script (picture drawn on Kaggle)): Medium close-up shot, evening, dim golden illumination spilling downwards from an oil lantern, detailed 2D car...
+[02:02:23 + 48.0 min]    prompt 003.png (written by story script (picture drawn on Kaggle)): Wide medium shot, evening, dim golden light radiating warmly from an overhead lantern, expressive 2D cartoon s...
+[02:02:23 + 48.0 min]    prompt 004.png (written by story script (picture drawn on Kaggle)): Shot: A medium‑wide view of the tailor shop at early morning, soft golden sunlight pours from the left‑hand wi...
+[02:02:23 + 48.0 min]    prompt 005.png (written by story script (picture drawn on Kaggle)): Shot: A wide shot of the same tailor shop in early morning, golden light entering from the left window bathing...
+[02:02:23 + 48.0 min]    prompt 006.png (written by story script (picture drawn on Kaggle)): Medium shot, morning, pale slanted sunlight filtering through shop windows with muted warm tones, vibrant 2D c...
+[02:02:23 + 48.0 min]    prompt 007.png (written by story script (picture drawn on Kaggle)): Medium shot, chilly morning, cold pale sunlight illuminating the shop with subdued blue and cream tones, polis...
+[02:02:23 + 48.0 min]    prompt 008.png (written by story script (picture drawn on Kaggle)): A wide shot captures the scene outside a rustic village shop under bright afternoon sunlight in a vibrant 2D c...
+[02:02:23 + 48.0 min]    prompt 009.png (written by story script (picture drawn on Kaggle)): A medium shot shows the exterior of a village shop in a cheerful 2D cartoon style during bright midday, with v...
+[02:02:23 + 48.0 min]    prompt 010.png (written by story script (picture drawn on Kaggle)): A medium shot, nighttime setting, cold bluish moonlight casting long dark shadows, 2D cartoon style. In the fo...
+[02:02:23 + 48.0 min]    prompt 011.png (written by story script (picture drawn on Kaggle)): A wide shot, nighttime setting, cold silver moonlight reflecting off the ground, 2D cartoon style. Chintu, an ...
+[02:02:23 + 48.0 min]    prompt 012.png (written by story script (picture drawn on Kaggle)): Medium shot, midnight, cool midnight blue and shadow tones illuminated by pale overhead moonlight, crisp 2D ca...
+[02:02:23 + 48.0 min]    prompt 013.png (written by story script (picture drawn on Kaggle)): Medium shot, midnight, pitch-black indoor setting dramatically illuminated by a directional flashlight beam cr...
+[02:02:23 + 48.0 min]    prompt 014.png (written by story script (picture drawn on Kaggle)): Medium shot inside the tailor shop at night, illuminated by a sharp conical flashlight beam cutting through de...
+[02:02:23 + 48.0 min]    prompt 015.png (written by story script (picture drawn on Kaggle)): Medium close-up shot inside the tailor shop at night, illuminated by a concentrated beam of yellow flashlight ...
+[02:02:23 + 48.0 min]    prompt 016.png (written by story script (picture drawn on Kaggle)): Medium wide shot, night, pale blue moonlight slicing through the dim tailor shop with deep dark shadows, color...
+[02:02:23 + 48.0 min]    prompt 017.png (written by story script (picture drawn on Kaggle)): Medium shot, night, sharp directional cone of bright flashlight illumination cutting through deep midnight blu...
+[02:02:23 + 48.0 min]    prompt 018.png (written by story script (picture drawn on Kaggle)): Medium wide shot, night, mysterious deep navy shadows cut by a bright warm flashlight beam, vibrant 2D cartoon...
+[02:02:23 + 48.0 min]    prompt 019.png (written by story script (picture drawn on Kaggle)): Medium shot, night, dim moody blue room lighting balanced by cool silver moonlight and yellow torch glow, expr...
+[02:02:23 + 48.0 min]    prompt 020.png (written by story script (picture drawn on Kaggle)): Medium shot, night, pale blue moonlight casting soft shadows through the windowpane, 2D cartoon style. Chintu,...
+[02:02:23 + 48.0 min]    prompt 021.png (written by story script (picture drawn on Kaggle)): Medium shot, night, silvery pale moonlight falling diagonally from the upper right, 2D cartoon style. Chintu, ...
+[02:02:23 + 48.0 min]    prompt 022.png (written by story script (picture drawn on Kaggle)): Wide shot at night under a gentle moonlit sky, soft silver light spilling from the left and bathing the scene ...
+[02:02:23 + 48.0 min]    prompt 023.png (written by story script (picture drawn on Kaggle)): Medium shot at night, moonlight pouring from the right side in cool blue and silver tones, casting soft shadow...
+[02:02:23 + 48.0 min]    prompt 024.png (written by story script (picture drawn on Kaggle)): A medium shot at dawn, bathed in gentle peach and golden morning light slanting from the right, rendered in a ...
+[02:02:23 + 48.0 min]    prompt 025.png (written by story script (picture drawn on Kaggle)): A wide shot at early dawn, illuminated by warm amber and golden sunlight spreading from the left horizon, depi...
+[02:02:23 + 48.0 min]    25 pictures will be drawn on Kaggle with ComfyUI (FLUX schnell)
+[02:02:23 + 48.0 min]    account 1: 0.0 h used this Kaggle week -> room for 10 clips today
+[02:02:23 + 48.0 min]    account 2: 0.0 h used this Kaggle week -> room for 10 clips today
+[02:02:23 + 48.0 min]    account 3: 0.0 h used this Kaggle week -> room for 10 clips today
+[02:02:23 + 48.0 min]    account 4: 0.0 h used this Kaggle week -> room for 10 clips today
+[02:02:23 + 48.0 min]    account 5: 0.0 h used this Kaggle week -> room for 10 clips today
+[02:02:23 + 48.0 min]    12 chains (one place = one continuous shot, max 3 clips): [001,002,003] [004,005] [006,007] [008,009] [010,011] [012,013] [014,015] [016,017] [018,019] [020,021] [022,023] [024,025]
+[02:02:54 + 48.5 min]    Kaggle job started on account 1 (acct-1): 5 clips, pictures by schnell, about 117 min
+[02:03:25 + 49.0 min]    Kaggle job started on account 2 (acct-2): 6 clips, pictures by schnell, about 136 min
+[02:03:59 + 49.6 min]    Kaggle job started on account 3 (acct-3): 6 clips, pictures by schnell, about 136 min
+[02:04:30 + 50.1 min]    Kaggle job started on account 4 (acct-4): 4 clips, pictures by schnell, about 97 min
+[02:04:59 + 50.6 min]    Kaggle job started on account 5 (acct-5): 4 clips, pictures by schnell, about 97 min
+[02:15:20 + 60.9 min]    Kaggle working ... 0 of 5 accounts finished
+[02:29:48 + 75.4 min]    Kaggle working ... 0 of 5 accounts finished
+[02:45:20 + 90.9 min]    Kaggle working ... 0 of 5 accounts finished
+[02:59:49 +105.4 min]    Kaggle working ... 0 of 5 accounts finished
+[03:15:19 +120.9 min]    Kaggle working ... 0 of 5 accounts finished
+[03:29:48 +135.4 min]    Kaggle working ... 0 of 5 accounts finished
+[03:45:20 +150.9 min]    Kaggle working ... 0 of 5 accounts finished
+[03:59:48 +165.4 min]    Kaggle working ... 0 of 5 accounts finished
+[04:15:18 +180.9 min]    Kaggle working ... 0 of 5 accounts finished
+[04:29:46 +195.4 min]    Kaggle working ... 0 of 5 accounts finished
+[04:45:17 +210.9 min]    Kaggle working ... 0 of 5 accounts finished
+[04:59:43 +225.3 min]    Kaggle working ... 0 of 5 accounts finished
+[05:15:13 +240.8 min]    Kaggle working ... 0 of 5 accounts finished
+[05:29:41 +255.3 min]    Kaggle working ... 0 of 5 accounts finished
+[05:45:11 +270.8 min]    Kaggle working ... 0 of 5 accounts finished
+[05:59:38 +285.2 min]    Kaggle working ... 0 of 5 accounts finished
+[06:15:08 +300.7 min]    Kaggle working ... 0 of 5 accounts finished
+[06:29:36 +315.2 min]    Kaggle working ... 0 of 5 accounts finished
+[06:45:08 +330.7 min]    Kaggle working ... 0 of 5 accounts finished
+[06:59:36 +345.2 min]    Kaggle working ... 0 of 5 accounts finished
+[07:05:47 +351.4 min]    account 1: Kaggle job status = not finished in time
+[07:05:47 +351.4 min]    account 1: no job report -> results not trusted, NOT used
+[07:05:47 +351.4 min]    account 2: Kaggle job status = not finished in time
+[07:05:48 +351.4 min]    account 2: no job report -> results not trusted, NOT used
+[07:05:48 +351.4 min]    account 3: Kaggle job status = not finished in time
+[07:05:48 +351.4 min]    account 3: no job report -> results not trusted, NOT used
+[07:05:48 +351.4 min]    account 4: Kaggle job status = not finished in time
+[07:05:49 +351.4 min]    account 4: no job report -> results not trusted, NOT used
+[07:05:49 +351.4 min]    account 5: Kaggle job status = not finished in time
+[07:05:49 +351.4 min]    account 5: no job report -> results not trusted, NOT used
+[07:05:49 +351.4 min]    0 AI clips received (of 25)
+[07:05:49 +351.4 min] STEP 4b clip doctor
+[07:05:49 +351.4 min]    25 pictures still missing -> Cloudflare backup
+[07:06:23 +352.0 min]    pictures 10/25
+[07:06:52 +352.5 min]    pictures 20/25
+[07:07:08 +352.7 min] STEP 5 video
