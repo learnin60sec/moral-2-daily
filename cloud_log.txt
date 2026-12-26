@@ -8784,3 +8784,85 @@ Upload successful: job.json (29KB)
 [07:06:23 +352.0 min]    pictures 10/25
 [07:06:52 +352.5 min]    pictures 20/25
 [07:07:08 +352.7 min] STEP 5 video
+[07:50:43 +  0.0 min] === CLOUD DAILY: 4.5-min video, AI clips: ALL pictures ===
+[07:50:43 +  0.0 min]     style: 2d_mystery | picture model: schnell | film look: none | upload: yes | Gemini keys: 2
+[07:50:43 +  0.0 min]    Kaggle can animate 50 pages today -> up to 3.9 min with a moving clip on EVERY page
+[07:50:43 +  0.0 min]    video shortened from 4.5 to 3.9 min so no page is left without a clip
+[07:50:43 +  0.0 min] STEP 1 story + voice
+[08:40:31 + 49.8 min]    real YouTube search matched by the story: hindi kahani cartoon
+[08:40:31 + 49.8 min]    खोया हुआ बकरे का रहस्य: 24 pictures needed
+[08:40:31 + 49.8 min] STEP 2 pictures: drawn on Kaggle with ComfyUI (FLUX schnell) in the same job as the clips
+[08:40:31 + 49.8 min] STEP 3+4 key moments -> Kaggle clips
+[08:40:31 + 49.8 min]    prompt 001.png (written by story script (picture drawn on Kaggle)): A medium shot set in the Sonpur village farm during the early morning, featuring warm golden side lighting cas...
+[08:40:31 + 49.8 min]    prompt 002.png (written by story script (picture drawn on Kaggle)): A medium shot set in the Sonpur village farm during the early morning, illuminated by soft golden morning ligh...
+[08:40:31 + 49.8 min]    prompt 003.png (written by story script (picture drawn on Kaggle)): A medium 2D cartoon shot set in the early morning at a wooden animal pen, characterized by soft golden sunrise...
+[08:40:31 + 49.8 min]    prompt 004.png (written by story script (picture drawn on Kaggle)): A medium 2D cartoon shot set in the early morning at the wooden animal pen, captured with cool blueish shadows...
+[08:40:31 + 49.8 min]    prompt 005.png (written by story script (picture drawn on Kaggle)): A medium shot, morning, soft golden sunlight streaming from the left side, vibrant 2D cartoon style with crisp...
+[08:40:31 + 49.8 min]    prompt 006.png (written by story script (picture drawn on Kaggle)): A medium shot, morning, warm ambient morning light filtering through wooden slats, vibrant 2D cartoon style wi...
+[08:40:31 + 49.8 min]    prompt 007.png (written by story script (picture drawn on Kaggle)): A medium shot of a village path at dawn in a vibrant 2D cartoon style, illuminated by soft golden morning ligh...
+[08:40:31 + 49.8 min]    prompt 008.png (written by story script (picture drawn on Kaggle)): A medium shot of a village path during a bright morning, utilizing a clear 2D cartoon aesthetic with warm, nat...
+[08:40:31 + 49.8 min]    prompt 009.png (written by story script (picture drawn on Kaggle)): Medium shot, morning time, soft warm golden sunlight casting gentle highlights from the left side, vibrant 2D ...
+[08:40:31 + 49.8 min]    prompt 010.png (written by story script (picture drawn on Kaggle)): Medium shot, morning time, bright sunlight filtering through the wooden slats of the pen, vibrant 2D cartoon s...
+[08:40:31 + 49.8 min]    prompt 011.png (written by story script (picture drawn on Kaggle)): Medium shot, morning sunlight, vibrant soft warm colors, 2D cartoon style. Rohit, a 9-year-old boy, average bu...
+[08:40:31 + 49.8 min]    prompt 012.png (written by story script (picture drawn on Kaggle)): Medium shot, morning sunlight, high-contrast vibrant colors, 2D cartoon style. Rohit, a 9-year-old boy, averag...
+[08:40:31 + 49.8 min]    prompt 013.png (written by story script (picture drawn on Kaggle)): A medium shot captures a bright morning scene on a dusty village path, illuminated by soft golden sunlight com...
+[08:40:31 + 49.8 min]    prompt 014.png (written by story script (picture drawn on Kaggle)): A medium shot captures the tranquil morning atmosphere on the dusty village path, bathed in warm directional s...
+[08:40:31 + 49.8 min]    prompt 015.png (written by story script (picture drawn on Kaggle)): Medium wide shot, crisp morning light, warm golden and earthy tones, clean 2D cartoon style. Rohit, a 9-year-o...
+[08:40:31 + 49.8 min]    prompt 016.png (written by story script (picture drawn on Kaggle)): Medium shot, bright early morning, angled warm sunlight, vibrant 2D cartoon style. Rohit, a 9-year-old boy wit...
+[08:40:31 + 49.8 min]    prompt 017.png (written by story script (picture drawn on Kaggle)): A wide 2D cartoon style shot captured in the crisp morning light, with soft golden sunlight casting long shado...
+[08:40:31 + 49.8 min]    prompt 018.png (written by story script (picture drawn on Kaggle)): A medium 2D cartoon style shot filmed during the bright morning, with directional sunlight filtering through t...
+[08:40:31 + 49.8 min]    prompt 019.png (written by story script (picture drawn on Kaggle)): A medium shot set inside the old well area during early morning, with soft golden sunlight streaming from the ...
+[08:40:31 + 49.8 min]    prompt 020.png (written by story script (picture drawn on Kaggle)): A medium shot set inside the old well area during bright morning, with clean directional daylight coming from ...
+[08:40:31 + 49.8 min]    prompt 021.png (written by story script (picture drawn on Kaggle)): Medium shot, morning time, bright golden sunlight streaming from the upper left, casting warm highlights and s...
+[08:40:31 + 49.8 min]    prompt 022.png (written by story script (picture drawn on Kaggle)): Medium shot, morning time, bright warm sunlight casting a cheerful glow across the entire scene in a vibrant 2...
+[08:40:31 + 49.8 min]    prompt 023.png (written by story script (picture drawn on Kaggle)): A medium shot is set at Sonpur farm during a bright morning, with warm sunlight coming from the upper left cas...
+[08:40:31 + 49.8 min]    prompt 024.png (written by story script (picture drawn on Kaggle)): A medium shot captures the Sonpur farm during a bright morning, featuring direct warm sunlight pouring in from...
+[08:40:31 + 49.8 min]    24 pictures will be drawn on Kaggle with ComfyUI (FLUX schnell)
+[08:40:31 + 49.8 min]    account 1: 0.0 h used this Kaggle week -> room for 10 clips today
+[08:40:31 + 49.8 min]    account 2: 0.0 h used this Kaggle week -> room for 10 clips today
+[08:40:31 + 49.8 min]    account 3: 0.0 h used this Kaggle week -> room for 10 clips today
+[08:40:31 + 49.8 min]    account 4: 0.0 h used this Kaggle week -> room for 10 clips today
+[08:40:31 + 49.8 min]    account 5: 0.0 h used this Kaggle week -> room for 10 clips today
+[08:40:31 + 49.8 min]    12 chains (one place = one continuous shot, max 3 clips): [001,002] [003,004] [005,006] [007,008] [009,010] [011,012] [013,014] [015,016] [017,018] [019,020] [021,022] [023,024]
+[08:41:03 + 50.3 min]    Kaggle job started on account 1 (acct-1): 6 clips, pictures by schnell, about 136 min
+[08:41:34 + 50.8 min]    Kaggle job started on account 2 (acct-2): 6 clips, pictures by schnell, about 136 min
+[08:42:03 + 51.3 min]    Kaggle job started on account 3 (acct-3): 4 clips, pictures by schnell, about 97 min
+[08:42:37 + 51.9 min]    Kaggle job started on account 4 (acct-4): 4 clips, pictures by schnell, about 97 min
+[08:43:06 + 52.4 min]    Kaggle job started on account 5 (acct-5): 4 clips, pictures by schnell, about 97 min
+[08:51:22 + 60.7 min]    Kaggle working ... 0 of 5 accounts finished
+[09:05:51 + 75.1 min]    Kaggle working ... 0 of 5 accounts finished
+[09:21:24 + 90.7 min]    Kaggle working ... 0 of 5 accounts finished
+[09:35:55 +105.2 min]    Kaggle working ... 0 of 5 accounts finished
+[09:51:26 +120.7 min]    Kaggle working ... 0 of 5 accounts finished
+[10:05:54 +135.2 min]    Kaggle working ... 0 of 5 accounts finished
+[10:21:26 +150.7 min]    Kaggle working ... 0 of 5 accounts finished
+[10:35:54 +165.2 min]    Kaggle working ... 0 of 5 accounts finished
+[10:51:25 +180.7 min]    Kaggle working ... 0 of 5 accounts finished
+[11:05:54 +195.2 min]    Kaggle working ... 0 of 5 accounts finished
+[11:21:25 +210.7 min]    Kaggle working ... 0 of 5 accounts finished
+[11:35:55 +225.2 min]    Kaggle working ... 0 of 5 accounts finished
+[11:51:26 +240.7 min]    Kaggle working ... 0 of 5 accounts finished
+[12:05:55 +255.2 min]    Kaggle working ... 0 of 5 accounts finished
+[12:21:27 +270.7 min]    Kaggle working ... 0 of 5 accounts finished
+[12:35:56 +285.2 min]    Kaggle working ... 0 of 5 accounts finished
+[12:51:27 +300.7 min]    Kaggle working ... 0 of 5 accounts finished
+[13:05:56 +315.2 min]    Kaggle working ... 0 of 5 accounts finished
+[13:21:27 +330.7 min]    Kaggle working ... 0 of 5 accounts finished
+[13:35:56 +345.2 min]    Kaggle working ... 0 of 5 accounts finished
+[13:43:10 +352.5 min]    account 1: Kaggle job status = not finished in time
+[13:43:11 +352.5 min]    account 1: no job report -> results not trusted, NOT used
+[13:43:11 +352.5 min]    account 2: Kaggle job status = not finished in time
+[13:43:11 +352.5 min]    account 2: no job report -> results not trusted, NOT used
+[13:43:11 +352.5 min]    account 3: Kaggle job status = not finished in time
+[13:43:12 +352.5 min]    account 3: no job report -> results not trusted, NOT used
+[13:43:12 +352.5 min]    account 4: Kaggle job status = not finished in time
+[13:43:12 +352.5 min]    account 4: no job report -> results not trusted, NOT used
+[13:43:12 +352.5 min]    account 5: Kaggle job status = not finished in time
+[13:43:13 +352.5 min]    account 5: no job report -> results not trusted, NOT used
+[13:43:13 +352.5 min]    0 AI clips received (of 24)
+[13:43:13 +352.5 min] STEP 4b clip doctor
+[13:43:13 +352.5 min]    24 pictures still missing -> Cloudflare backup
+[13:43:21 +352.6 min]    picture error 400: [{"message": "AiError: AiError: Input prompt contains NSFW content. (9b965013-745a-4cd0-b916-4d99772a5d40)", "code": 8007}]
+[13:43:48 +353.1 min]    pictures 10/24
+[13:44:21 +353.6 min]    pictures 20/24
+[13:44:32 +353.8 min] STEP 5 video
