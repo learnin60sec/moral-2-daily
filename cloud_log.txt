@@ -8971,3 +8971,84 @@ Upload successful: job.json (29KB)
 [06:32:37 +340.2 min]    Short made: 5965 KB
 [06:32:38 +340.2 min]    Short uploaded: https://youtube.com/shorts/QqPfmoLifXs (public at 2026-12-27T13:00:00Z)
 [06:32:39 +340.2 min] === DONE in 340 min ===
+[01:13:07 +  0.0 min] === CLOUD DAILY: 4.5-min video, AI clips: ALL pictures ===
+[01:13:07 +  0.0 min]     style: 2d_mystery | picture model: schnell | film look: none | upload: yes | Gemini keys: 2
+[01:13:07 +  0.0 min]    Kaggle can animate 50 pages today -> up to 3.9 min with a moving clip on EVERY page
+[01:13:07 +  0.0 min]    video shortened from 4.5 to 3.9 min so no page is left without a clip
+[01:13:07 +  0.0 min] STEP 1 story + voice
+[01:59:48 + 46.7 min]    real YouTube search matched by the story: jasoosi kahaniyan hindi mein
+[01:59:48 + 46.7 min]    बंद स्कूल के बोर्ड पर चमकते सवाल: 25 pictures needed
+[01:59:48 + 46.7 min] STEP 2 pictures: drawn on Kaggle with ComfyUI (FLUX schnell) in the same job as the clips
+[01:59:48 + 46.7 min] STEP 3+4 key moments -> Kaggle clips
+[01:59:48 + 46.7 min]    prompt 001.png (written by story script (picture drawn on Kaggle)): Medium-wide shot, winter morning, pale diffuse sunlight slanting from the upper right casting soft shadows, vi...
+[01:59:48 + 46.7 min]    prompt 002.png (written by story script (picture drawn on Kaggle)): Medium shot, early winter morning, soft pale sunlight streaming from the left, rich 2D cartoon style with cris...
+[01:59:48 + 46.7 min]    prompt 003.png (written by story script (picture drawn on Kaggle)): A wide shot in 2D cartoon style set during a bright winter morning with sharp, directional sunlight casting lo...
+[01:59:48 + 46.7 min]    prompt 004.png (written by story script (picture drawn on Kaggle)): A medium shot in 2D cartoon style captures the school courtyard on a clear winter morning with bright daylight...
+[01:59:48 + 46.7 min]    prompt 005.png (written by story script (picture drawn on Kaggle)): Wide shot, early morning, dim pale light filtering through grimy windows casting muted shadows with vibrant em...
+[01:59:48 + 46.7 min]    prompt 006.png (written by story script (picture drawn on Kaggle)): Medium shot, early morning, dim cool light entering from dirty classroom windows, casting deep blue shadows an...
+[01:59:48 + 46.7 min]    prompt 007.png (written by story script (picture drawn on Kaggle)): A medium shot of a classroom interior during a bright morning in a 2D cartoon style, with cool sunlight stream...
+[01:59:48 + 46.7 min]    prompt 008.png (written by story script (picture drawn on Kaggle)): A medium shot of a classroom interior during the morning in a 2D cartoon style, with sunlight filtering throug...
+[01:59:48 + 46.7 min]    prompt 009.png (written by story script (picture drawn on Kaggle)): Medium shot, afternoon, overcast and cool diffused light with muted grey and blue tones, 2D cartoon style. Tan...
+[01:59:48 + 46.7 min]    prompt 010.png (written by story script (picture drawn on Kaggle)): Medium shot, afternoon, dim and gloomy light filtering through heavy clouds, 2D cartoon style. Tanmay, a 10-ye...
+[01:59:48 + 46.7 min]    prompt 011.png (written by story script (picture drawn on Kaggle)): A medium 2D cartoon shot set during the golden hour at a school gate. The scene is bathed in warm, saturated o...
+[01:59:48 + 46.7 min]    prompt 012.png (written by story script (picture drawn on Kaggle)): A medium 2D cartoon shot set at the school gate during the golden hour, with warm, glowing sunlight hitting th...
+[01:59:48 + 46.7 min]    prompt 013.png (written by story script (picture drawn on Kaggle)): A medium shot at dusk captures the scene under warm overhead illumination in a vibrant 2D cartoon style. Tanma...
+[01:59:48 + 46.7 min]    prompt 014.png (written by story script (picture drawn on Kaggle)): A medium shot at dusk captures the quiet interior in a charming 2D cartoon style, bathed in warm downward illu...
+[01:59:48 + 46.7 min]    prompt 015.png (written by story script (picture drawn on Kaggle)): Medium shot, evening dusk, fading golden-purple daylight slanting from the left, clean 2D cartoon style with v...
+[01:59:48 + 46.7 min]    prompt 016.png (written by story script (picture drawn on Kaggle)): Medium shot, late evening dusk transitioning into twilight, cool purplish-blue ambient light with dim golden r...
+[01:59:48 + 46.7 min]    prompt 017.png (written by story script (picture drawn on Kaggle)): Medium shot, evening time, directional warm flashlight beam shining from the side cutting through the dark cla...
+[01:59:48 + 46.7 min]    prompt 018.png (written by story script (picture drawn on Kaggle)): Medium shot, evening time, bright illumination from a handheld flashlight cutting through the dim surroundings...
+[01:59:48 + 46.7 min]    prompt 019.png (written by story script (picture drawn on Kaggle)): Medium shot, night, illuminated by a harsh white flashlight beam cutting through cold indigo shadows and an ee...
+[01:59:48 + 46.7 min]    prompt 020.png (written by story script (picture drawn on Kaggle)): Medium shot, night, bathed in cool blue moonlight pouring through the classroom window with soft rim lighting ...
+[01:59:48 + 46.7 min]    prompt 021.png (written by story script (picture drawn on Kaggle)): Medium shot, late night in a school yard, moonlit setting with cool blue tones and deep contrasting shadows, 2...
+[01:59:48 + 46.7 min]    prompt 022.png (written by story script (picture drawn on Kaggle)): Medium shot, late night in a school yard, silver moonlight highlighting the textures, 2D cartoon style. Tanmay...
+[01:59:48 + 46.7 min]    prompt 023.png (written by story script (picture drawn on Kaggle)): A wide shot is set outside the school building at midnight, illuminated by soft silver moonlight casting gentl...
+[01:59:48 + 46.7 min]    prompt 024.png (written by story script (picture drawn on Kaggle)): A medium shot is set outside the school courtyard at midnight under a serene night sky, illuminated by soft si...
+[01:59:48 + 46.7 min]    prompt 025.png (written by story script (picture drawn on Kaggle)): A wide shot is set in front of the school entrance at midnight, bathed in a silver glow from the bright moon o...
+[01:59:48 + 46.7 min]    25 pictures will be drawn on Kaggle with ComfyUI (FLUX schnell)
+[01:59:48 + 46.7 min]    account 1: 0.0 h used this Kaggle week -> room for 10 clips today
+[01:59:48 + 46.7 min]    account 2: 0.0 h used this Kaggle week -> room for 10 clips today
+[01:59:48 + 46.7 min]    account 3: 0.0 h used this Kaggle week -> room for 10 clips today
+[01:59:48 + 46.7 min]    account 4: 0.0 h used this Kaggle week -> room for 10 clips today
+[01:59:48 + 46.7 min]    account 5: 0.0 h used this Kaggle week -> room for 10 clips today
+[01:59:48 + 46.7 min]    12 chains (one place = one continuous shot, max 3 clips): [001,002] [003,004] [005,006] [007,008] [009,010] [011,012] [013,014] [015,016] [017,018] [019,020] [021,022] [023,024,025]
+[01:59:59 + 46.9 min]    Kaggle job started on account 1 (acct-1): 6 clips, pictures by schnell, about 136 min
+[02:00:11 + 47.1 min]    Kaggle job started on account 2 (acct-2): 7 clips, pictures by schnell, about 155 min
+[02:00:20 + 47.2 min]    Kaggle job started on account 3 (acct-3): 4 clips, pictures by schnell, about 97 min
+[02:00:30 + 47.4 min]    Kaggle job started on account 4 (acct-4): 4 clips, pictures by schnell, about 97 min
+[02:01:03 + 47.9 min]    Kaggle job started on account 5 (acct-5): 4 clips, pictures by schnell, about 97 min
+[02:13:31 + 60.4 min]    Kaggle working ... 0 of 5 accounts finished
+[02:43:41 + 90.6 min]    Kaggle working ... 0 of 5 accounts finished
+[02:58:13 +105.1 min]    Kaggle working ... 0 of 5 accounts finished
+[03:13:48 +120.7 min]    Kaggle working ... 0 of 5 accounts finished
+[03:28:22 +135.3 min]    Kaggle working ... 0 of 5 accounts finished
+[03:43:59 +150.9 min]    Kaggle working ... 0 of 5 accounts finished
+[03:58:34 +165.4 min]    Kaggle working ... 0 of 5 accounts finished
+[04:13:09 +180.0 min]    Kaggle working ... 0 of 5 accounts finished
+[04:28:45 +195.6 min]    Kaggle working ... 0 of 5 accounts finished
+[04:43:19 +210.2 min]    Kaggle working ... 0 of 5 accounts finished
+[04:58:55 +225.8 min]    Kaggle working ... 0 of 5 accounts finished
+[05:13:28 +240.4 min]    Kaggle working ... 0 of 5 accounts finished
+[05:29:05 +256.0 min]    Kaggle working ... 0 of 5 accounts finished
+[05:43:39 +270.5 min]    Kaggle working ... 0 of 5 accounts finished
+[05:58:12 +285.1 min]    Kaggle working ... 0 of 5 accounts finished
+[06:13:47 +300.7 min]    Kaggle working ... 0 of 5 accounts finished
+[06:28:20 +315.2 min]    Kaggle working ... 0 of 5 accounts finished
+[06:43:56 +330.8 min]    Kaggle working ... 0 of 5 accounts finished
+[06:58:28 +345.4 min]    Kaggle working ... 0 of 5 accounts finished
+[07:01:35 +348.5 min]    account 1: Kaggle job status = not finished in time
+[07:01:36 +348.5 min]    account 1: no job report -> results not trusted, NOT used
+[07:01:36 +348.5 min]    account 2: Kaggle job status = not finished in time
+[07:01:37 +348.5 min]    account 2: no job report -> results not trusted, NOT used
+[07:01:37 +348.5 min]    account 3: Kaggle job status = not finished in time
+[07:01:37 +348.5 min]    account 3: no job report -> results not trusted, NOT used
+[07:01:37 +348.5 min]    account 4: Kaggle job status = not finished in time
+[07:01:38 +348.5 min]    account 4: no job report -> results not trusted, NOT used
+[07:01:38 +348.5 min]    account 5: Kaggle job status = not finished in time
+[07:01:38 +348.5 min]    account 5: no job report -> results not trusted, NOT used
+[07:01:38 +348.5 min]    0 AI clips received (of 25)
+[07:01:38 +348.5 min] STEP 4b clip doctor
+[07:01:38 +348.5 min]    25 pictures still missing -> Cloudflare backup
+[07:02:14 +349.1 min]    pictures 10/25
+[07:02:51 +349.7 min]    pictures 20/25
+[07:03:13 +350.1 min] STEP 5 video
